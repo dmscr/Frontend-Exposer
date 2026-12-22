@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Frontend Exposer",
+  "version": "1.0.0",
+  "minimum_chrome_version": "123",
+  "description": "Find exposed source maps, hardcoded secrets and internal routes in sites you are authorized to test.",
+  "permissions": ["storage", "webRequest", "activeTab"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html" }
+}
