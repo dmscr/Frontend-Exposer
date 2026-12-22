@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Frontend Exposer</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f6f8,#14202b);--fg:light-dark(#14202b,#e5edf3);--line:light-dark(#c5d1da,#34495a);--high:light-dark(#b4232f,#ff8088);--medium:light-dark(#8a5a00,#f2bd52);--map:light-dark(#0b6b75,#5fd0dc)}
+body{width:440px;margin:0;padding:14px;background:var(--bg);color:var(--fg);font:13px/1.45 system-ui,sans-serif}
+h1{font:700 18px/1.2 ui-serif,Georgia,serif;margin:0}
+h2{font-size:14px;margin:16px 0 4px;border-bottom:2px solid var(--fg)}
+p{margin:6px 0}
+button{font:inherit;padding:4px 9px;margin:2px 4px 2px 0;cursor:pointer}
+summary{cursor:pointer;overflow-wrap:anywhere;padding:4px 0}
+.item{border-left:3px solid var(--line);padding:2px 8px;margin:4px 0;overflow-wrap:anywhere}
+.high{border-color:var(--high)}.medium{border-color:var(--medium)}.map{border-color:var(--map)}
+</style>
+<h1>Frontend Exposer</h1>
+<p id="status"></p>
+<div id="actions"></div>
+<main id="out"></main>
+<script type="module" src="popup.js"></script>
