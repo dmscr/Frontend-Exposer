@@ -1,5 +1,5 @@
 # Frontend Exposer
-<img width="438" height="238" alt="image" src="https://github.com/user-attachments/assets/ab0d3bf2-7e4c-4f4e-ba21-30c461b645d7" />
+<img width="428" height="238" alt="image" src="https://github.com/user-attachments/assets/ab0d3bf2-7e4c-4f4e-ba21-30c461b645d7" />
 
 A Chrome (Manifest V3) extension that shows what your frontend gives away: public source maps, hardcoded secrets and internal routes, including those in lazy-loaded chunks.
 
