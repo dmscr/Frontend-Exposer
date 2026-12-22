@@ -65,4 +65,4 @@ frontend-exposer/
 Rotate exposed secrets (deleting them from the code is not enough), move them server-side, and stop publishing source maps publicly.
 
 ## Development
-Run `node test.mjs`, then reload the extension in `chrome://extensions`.
+Run `node test.mjs`, then reload the extension in
