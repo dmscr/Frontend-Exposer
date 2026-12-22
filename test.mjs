@@ -1,0 +1,12 @@
+import assert from 'node:assert';
+import { writeFileSync } from 'node:fs';
+import { scan } from './lib.js';
+import { zip, safePath } from './zip.js';
+const fake = 'AKIA' + 'ABCDEFGH12345678';
+const r = scan(`const a="${fake}",b={apiKey:"q8Zr2LmP0xVt7NcW4yKd"};fetch("/api/users");fetch(\`https://staging.example.com/x/\${a}\`);`);
+assert.equal(r.secrets.length, 2);
+assert.equal(r.endpoints.length, 2);
+assert(!JSON.stringify(r).includes(fake));
+assert.equal(safePath('webpack:///../../src/a.js'), 'src/a.js');
+writeFileSync('/tmp/t.zip', Buffer.from(await zip(new Map([['a/b.js', 'x=1']])).arrayBuffer()));
+console.log('All tests passed');
