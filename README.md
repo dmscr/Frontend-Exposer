@@ -59,8 +59,8 @@ Chrome extensions cannot fetch scripts or source maps over file:// URLs. To test
 1. Serve a local test directory containing dummy scripts/source maps over HTTP:
 
 ```bash
- python3 -m http.server 8080
- ```
+cd test-target && python3 -m http.server 8080
+```
 
 3. Open http://localhost:8080 in Chrome.
 4. Click the Frontend Exposer toolbar icon, select Enable and reload, and verify that hardcoded secrets, internal hosts, and .map files are flagged.
