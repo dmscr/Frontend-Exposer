@@ -6,7 +6,6 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Size](https://img.shields.io/badge/Size-Tiny-lightgrey)
 ![Tests](https://github.com/dmscr/Frontend-Exposer/actions/workflows/test.yml/badge.svg)
-![Frontend Exposer Demo](docs/demo.png)
 
 
 
@@ -19,6 +18,9 @@ A Chrome (Manifest V3) extension that shows what your frontend gives away: publi
 
 ## Overview
 Frontend Exposer watches the scripts a page loads. Click around the app: each new chunk is scanned as it arrives. All analysis happens in your browser.
+![Frontend Exposer Demo](docs/demo.png)
+
+
 
 ## Features
 - **Live capture** of page scripts, including dynamic imports.
