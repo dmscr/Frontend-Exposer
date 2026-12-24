@@ -57,11 +57,13 @@ node test.mjs
 
 Chrome extensions cannot fetch scripts or source maps over file:// URLs. To test the extension locally without scanning live external sites:
 1. Serve a local test directory containing dummy scripts/source maps over HTTP:
-   ```bash
-   python3 -m http.server 8080```
 
-2. Open http://localhost:8080 in Chrome.
-3. Click the Frontend Exposer toolbar icon, select Enable and reload, and verify that hardcoded secrets, internal hosts, and .map files are flagged.
+```bash
+ python3 -m http.server 8080
+ ```
+
+3. Open http://localhost:8080 in Chrome.
+4. Click the Frontend Exposer toolbar icon, select Enable and reload, and verify that hardcoded secrets, internal hosts, and .map files are flagged.
 
 
 
@@ -76,6 +78,8 @@ frontend-exposer/
 ├── popup.js        Findings view and exports
 ├── zip.js          ZIP writer and path sanitiser
 ├── test.mjs        Scanner and ZIP tests (node test.mjs)
+├── docs/           Demo screenshots
+├── test-target/    Dummy tests
 └── vendor/         Acorn 8.14.0 parser (MIT)
 ```
 
