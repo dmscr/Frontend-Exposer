@@ -35,7 +35,7 @@ Frontend Exposer watches the scripts a page loads. Click around the app: each ne
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and select the `frontend-exposer` folder.
 
-Requires Chrome 123 or later. No build step.
+> **Requires *Chrome 123* or later. No build step.**
 
 ## Usage
 1. Open your target site and click the extension icon.
