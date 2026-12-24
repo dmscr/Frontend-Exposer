@@ -42,6 +42,30 @@ Requires Chrome 123 or later. No build step.
 2. Click **Enable and reload** and accept the permission prompt. If the popup closes, reopen it and reload the page if no scripts appear.
 3. Use the app so lazy chunks load, then review findings and export.
 
+## Testing
+
+### Unit Tests
+Run the scanner and ZIP sanitizer test suite with Node.js (requires Node 20+):
+```bash
+node test.mjs
+```
+
+
+
+### Local Extension Testing
+
+
+Chrome extensions cannot fetch scripts or source maps over file:// URLs. To test the extension locally without scanning live external sites:
+1. Serve a local test directory containing dummy scripts/source maps over HTTP:
+   ```bash
+   python3 -m http.server 8080```
+
+2. Open http://localhost:8080 in Chrome.
+3. Click the Frontend Exposer toolbar icon, select Enable and reload, and verify that hardcoded secrets, internal hosts, and .map files are flagged.
+
+
+
+
 ## File structure
 ```
 frontend-exposer/
